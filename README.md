@@ -26,6 +26,20 @@
 - **25.08.15** – Our work became part of the **[MARS Challenge (Plan Track)](https://mars-eai.github.io/MARS-Challenge-Webpage/)** — welcome to participate!
 - **25.06.09** – Released the **paper, code and dataset** for public access.
 
+## Local 3B reproduction evidence
+
+This repository includes a hash-bound local reproduction record for the 3B L1,
+L2, and L3 benchmark workflows. See
+[`docs/reproduction/`](docs/reproduction/README.md) for the native report,
+retained checkpoint/evaluation/video manifest, verification utility, and
+storage-cleanup record.
+
+The recorded results are benchmark-level activation, symbolic planning, and
+2D trajectory-prediction results. They are not an end-to-end robot-execution
+claim, and the GRPO validation files are not an untouched holdout. Execution
+system extensions are maintained on separate branches and are not part of
+this native reproduction record.
+
 ## 🎯 Key Features
 
 - **Hierarchical Dataset**: 23,737 tasks, 100 scenes, 6 robot types, ≥1,000 asset combos. 

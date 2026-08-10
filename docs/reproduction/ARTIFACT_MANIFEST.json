@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T14:18:08+08:00",
+  "scope": "VIKI-R 3B benchmark-level native reproduction for L1/L2/L3",
+  "claim_boundary": "This manifest supports benchmark training, export, full-split inference, and visualization. It does not support end-to-end robot execution or untouched-holdout claims.",
+  "source": {
+    "repository": "https://github.com/yunlongguo2000/VIKI-R",
+    "reproduction_commit": "48d9364873d079c76bd4012b48f7ff2fcc918ef0",
+    "contains_viki_exec": false
+  },
+  "repository_documents": {
+    "native_report": {
+      "path": "docs/reproduction/VIKI_R_NATIVE_REPRODUCTION_REPORT.md",
+      "size_bytes": 34028,
+      "sha256": "c3029161f928855ca9d81a14ee0ca9a53a282bff69f5e53df0e782f448646d6c"
+    },
+    "storage_cleanup": {
+      "path": "docs/reproduction/STORAGE_CLEANUP_20260810.md",
+      "size_bytes": 3405,
+      "sha256": "c921edcc5670c91911a87c08d059f7bbe745f60613538745a1a3d45fd2289136"
+    }
+  },
+  "dataset": {
+    "name": "henggg/VIKI-R",
+    "revision": "0160418e37518a99cb3f67d9c04521e651f29834",
+    "manifest": {
+      "path": "/vepfs-mlp2/c20250510/250404002/_datasets/henggg-VIKI-R-grpo-repro2_20260807T150054Z/DATASET_MANIFEST.json",
+      "size_bytes": 1453,
+      "sha256": "b44b3a6c05e2ae4540773ebc247b365b50a9475eef2cc3f5234f74cd22c4be23"
+    },
+    "splits": {
+      "l1_train": {"rows": 8171, "sha256": "0e3f7cb88d42b68310c588d8d02a2760eed564f6a7f357c9badd2422aa4062a7"},
+      "l1_test": {"rows": 2043, "sha256": "7a659e4a37468631024dae82dcd0181c7c62b6ea9940f916a8aa455e89e45127"},
+      "l2_train": {"rows": 7196, "sha256": "7bc46fc29a001eb83953631ba2cc710638a21d774f178cdba62177a3ce9091dd"},
+      "l2_val": {"rows": 1218, "sha256": "7fd0d66143db216de7b908ffc424fdc454a341f03b1e50243542bc8505065686"},
+      "l2_test": {"rows": 1800, "sha256": "6e98833a5233b884b2f0278335669d0cfa2f5c5c4f7d9969d7a5cf43f1f740cd"},
+      "l3_train": {"rows": 1767, "sha256": "13693132b537113540fb362ec8a0f5ff71d434f900b07d5b4500ac01d07e70ed"},
+      "l3_test": {"rows": 442, "sha256": "4506e7be17d3aa7340d412b60d522aac82c291776a5f23a0ce18bbf5e78bdeaa"}
+    }
+  },
+  "formal_runs": {
+    "l1": {
+      "run_id": "P18",
+      "terminal_step": 155,
+      "exit_code": 0,
+      "finished_at": "2026-08-10T05:20:19.029204579+08:00",
+      "contract": {
+        "path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P18_grpo/viki_r_3b_l1_full5_successor_20260809T133819Z/P18_CONTRACT.md",
+        "size_bytes": 1449,
+        "sha256": "27a4639cffbe55f06dd48b602c99e1fc5b1c106ed1dc8980384dd4a27f97bbbf"
+      },
+      "model_directory": {
+        "kind": "directory",
+        "path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P18_grpo/viki_r_3b_l1_full5_successor_20260809T133819Z/analysis/hf_step155",
+        "file_count": 13,
+        "total_file_bytes": 8147614522,
+        "identity_files": [
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P18_grpo/viki_r_3b_l1_full5_successor_20260809T133819Z/analysis/hf_step155/config.json", "size_bytes": 1459, "sha256": "a79d6d2fad6e46d43a61b2df85aee9ae4f8b7906d599bd79b173e260435c4327"},
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P18_grpo/viki_r_3b_l1_full5_successor_20260809T133819Z/analysis/hf_step155/model.safetensors.index.json", "size_bytes": 65506, "sha256": "7acb309d80c52b116afae239cb847b2c9466c62eccaa3e142ac20a5c59993508"},
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P18_grpo/viki_r_3b_l1_full5_successor_20260809T133819Z/analysis/hf_step155/model-00001-of-00002.safetensors", "size_bytes": 4981778584, "sha256": "4c746af1f19b19777ded11662d71e5a2cc3e69afee27e843137a2cc356d4bd2c"},
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P18_grpo/viki_r_3b_l1_full5_successor_20260809T133819Z/analysis/hf_step155/model-00002-of-00002.safetensors", "size_bytes": 3149889344, "sha256": "fdf643298d501946aa929a445ffc7e8e4f21037e3f3714e37d25b2c7ef68ced3"}
+        ]
+      },
+      "evaluation": {
+        "summary": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P18_grpo/viki_r_3b_l1_full5_successor_20260809T133819Z/analysis/eval_full2043_20260810T062300Z/summary.json", "size_bytes": 501, "sha256": "5d547bd7a9b59967711474c83d2e6fd505c96db2ca4b4f91551c11996643b012"},
+        "predictions": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P18_grpo/viki_r_3b_l1_full5_successor_20260809T133819Z/analysis/eval_full2043_20260810T062300Z/predictions.jsonl", "size_bytes": 3633982, "sha256": "ec3ae6579c5dd57398366d1642e20455337cdf835e601841a42c4e8018fc1742"},
+        "samples": 2043,
+        "errors": 0,
+        "format_rate": 1.0,
+        "activation_accuracy": 0.836025
+      }
+    },
+    "l2": {
+      "run_id": "P12",
+      "terminal_step": 420,
+      "exit_code": 0,
+      "finished_at": "2026-08-09T10:25:49.170889771+08:00",
+      "contract": {
+        "path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P12_grpo/viki_r_3b_l2_full15_20260807T154023Z/P12_CONTRACT.md",
+        "size_bytes": 1451,
+        "sha256": "71e11d767876fa7ec4ab130bfb385ce55ab17c84b850eeef2b225df343dde1f5"
+      },
+      "model_directory": {
+        "kind": "directory",
+        "path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P12_grpo/viki_r_3b_l2_full15_20260807T154023Z/analysis/hf_step420",
+        "file_count": 13,
+        "total_file_bytes": 8147614475,
+        "identity_files": [
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P12_grpo/viki_r_3b_l2_full15_20260807T154023Z/analysis/hf_step420/config.json", "size_bytes": 1459, "sha256": "a79d6d2fad6e46d43a61b2df85aee9ae4f8b7906d599bd79b173e260435c4327"},
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P12_grpo/viki_r_3b_l2_full15_20260807T154023Z/analysis/hf_step420/model.safetensors.index.json", "size_bytes": 65506, "sha256": "8a2b76ffe0c3bdb5a168bf688f4d69a8e4219bc515d6306175b4ddd666f56801"},
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P12_grpo/viki_r_3b_l2_full15_20260807T154023Z/analysis/hf_step420/model-00001-of-00002.safetensors", "size_bytes": 4436429184, "sha256": "c928aea4dfe72fd96467bef71f41862776488858c87319bc6e3bc99deceab153"},
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P12_grpo/viki_r_3b_l2_full15_20260807T154023Z/analysis/hf_step420/model-00002-of-00002.safetensors", "size_bytes": 3695238768, "sha256": "f7a192564eb63340a7bff7059b20d89911239f75f13dd6ad531fe6520975f4a5"}
+        ]
+      },
+      "evaluation": {
+        "summary": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P12_grpo/viki_r_3b_l2_full15_20260807T154023Z/analysis/eval_full1800_20260809T120800Z/summary.json", "size_bytes": 483, "sha256": "29054160de820da4446efdfd1bc5f3041f46de9e49210762c8f2dffd78406229"},
+        "predictions": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P12_grpo/viki_r_3b_l2_full15_20260807T154023Z/analysis/eval_full1800_20260809T120800Z/predictions.jsonl", "size_bytes": 79881493, "sha256": "d805ca98539e061610995259973fb69dbae7690d00b4b91ece3f323382e97ab0"},
+        "stratified_summary": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P12_grpo/viki_r_3b_l2_full15_20260807T154023Z/analysis/stratified_metrics_v2_20260810T070000Z/STRATIFIED_SUMMARY.json", "size_bytes": 12657, "sha256": "fac09429b5d571aba44abc26653a64cf91610bc997b3b1e7c9028d6532c7c6e2"},
+        "samples": 1800,
+        "errors": 0,
+        "format_rate": 1.0,
+        "planning_accuracy": 0.978889
+      }
+    },
+    "l3": {
+      "run_id": "P14",
+      "terminal_step": 12,
+      "exit_code": 0,
+      "finished_at": "2026-08-09T18:57:15.214509166+08:00",
+      "contract": {
+        "path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P14_grpo/viki_r_3b_l3_full2_20260809T100254Z/P14_CONTRACT.md",
+        "size_bytes": 1677,
+        "sha256": "91b158955b3328844fc7c280c0f4f4bf1e6db8fcb867794383fc397be1f0d37b"
+      },
+      "model_directory": {
+        "kind": "directory",
+        "path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P14_grpo/viki_r_3b_l3_full2_20260809T100254Z/analysis/hf_step12",
+        "file_count": 13,
+        "total_file_bytes": 8147614594,
+        "identity_files": [
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P14_grpo/viki_r_3b_l3_full2_20260809T100254Z/analysis/hf_step12/config.json", "size_bytes": 1459, "sha256": "a79d6d2fad6e46d43a61b2df85aee9ae4f8b7906d599bd79b173e260435c4327"},
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P14_grpo/viki_r_3b_l3_full2_20260809T100254Z/analysis/hf_step12/model.safetensors.index.json", "size_bytes": 65506, "sha256": "8a7f4516052863089fcbf45728939e49ad48c3f6892e8a06b5f7a8621f3fe352"},
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P14_grpo/viki_r_3b_l3_full2_20260809T100254Z/analysis/hf_step12/model-00001-of-00002.safetensors", "size_bytes": 4956264776, "sha256": "23b9fe3477fec94ab0da8392f85726480f1638dd42833796e12e2cf11eaef763"},
+          {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P14_grpo/viki_r_3b_l3_full2_20260809T100254Z/analysis/hf_step12/model-00002-of-00002.safetensors", "size_bytes": 3175403224, "sha256": "91ccd74f05e9848bbae8e40a8bdd4f97f06c9734f65883da5753c898d5e71ecb"}
+        ]
+      },
+      "evaluation": {
+        "summary": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P14_grpo/viki_r_3b_l3_full2_20260809T100254Z/analysis/eval_full442_20260810T062300Z/summary.json", "size_bytes": 751, "sha256": "86ce12610769b0b92878763c1f74788cb2f6447f249aa7787f1811a53d4e89ad"},
+        "predictions": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P14_grpo/viki_r_3b_l3_full2_20260809T100254Z/analysis/eval_full442_20260810T062300Z/predictions.jsonl", "size_bytes": 760043, "sha256": "5099079dafac2d607df715c1cd5006c9c59b3ec561b8e69c99fb0e2be6648155"},
+        "samples": 442,
+        "errors": 0,
+        "format_rate": 1.0,
+        "rmse_mean": 63.1528,
+        "hausdorff_mean": 83.6448,
+        "dynamic_frechet_mean": 89.1498
+      }
+    }
+  },
+  "visual_evidence": {
+    "combined": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/VIKI_R_MULTI_SCENE/viki_r_l1_l2_l3_combined_showcase_20260810T072000Z.mp4", "size_bytes": 6345752, "sha256": "4d83753977822c6f76c0548ac2f12b0fa5d080902f35052595f3b15ef909c903"},
+    "l1": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/VIKI_R_MULTI_SCENE/viki_l1_12scene_activation_showcase_20260810T071000Z/viki_r_l1_activation_showcase.mp4", "size_bytes": 1808292, "sha256": "25231fb0a3256aa15098bc01ffdd54997dde29f1f1f916e209fe67b075d3c094"},
+    "l2": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/VIKI_R_MULTI_SCENE/viki_l2_all14_task_families_20260810T064000Z/viki_r_l2_multiscene_showcase.mp4", "size_bytes": 2012962, "sha256": "66f9db77cb4d12d9b71d69687b74bdb43cca0575e08542bbfb66731d358153a2"},
+    "l3": {"path": "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/VIKI_R_MULTI_SCENE/viki_l3_12scene_trajectory_showcase_20260810T065000Z/viki_r_l3_trajectory_showcase.mp4", "size_bytes": 2549850, "sha256": "d96bb7e42eb95c2fdfdf7d748c30ba1f5adaee887d124b758c43bb0b92688f5d"}
+  },
+  "pruned_intermediates": {
+    "record": "docs/reproduction/STORAGE_CLEANUP_20260810.md",
+    "total_bytes": 138906774268,
+    "paths": [
+      "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P11_grpo/viki_r_3b_l2_grpo_smoke8_20260807T151600Z/output/global_step_1",
+      "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P13_grpo/viki_r_3b_l3_grpo_smoke8_20260809T095516Z/output/global_step_1",
+      "/vepfs-mlp2/c20250510/250404002/projects/MARS-EAI/outputs/reproduction/REPRO-2/P15_grpo/viki_r_3b_l1_grpo_smoke8_20260809T100800Z/output/global_step_1"
+    ]
+  }
+}
